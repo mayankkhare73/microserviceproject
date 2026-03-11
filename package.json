@@ -1,0 +1,17 @@
+{
+  "name": "mkproj",
+  "version": "1.0.0",
+  "description": "Microservice-based Application with NestJS Backend and Next.js Frontend",
+  "private": true,
+  "scripts": {
+    "backend:product": "cd backend/product-service && npm run start:dev",
+    "backend:order": "cd backend/order-service && npm run start:dev",
+    "backend:all": "concurrently \"npm run backend:product\" \"npm run backend:order\"",
+    "frontend": "cd frontend && npm run dev",
+    "start": "concurrently \"npm run backend:product\" \"npm run backend:order\" \"npm run frontend\"",
+    "install:all": "npm install && cd backend/product-service && npm install && cd ../order-service && npm install && cd ../../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

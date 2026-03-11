@@ -1,0 +1,20 @@
+{
+  "data": [
+    {
+      "id": 6,
+      "name": "Gender",
+      "fieldType": "LIST",
+      "defaultValue": "1",
+      "required": true,
+      "listOfValues1": ["Male", "Female", "Others"]
+    },
+    {
+      "id": 7,
+      "name": "Love React?",
+      "fieldType": "RADIO",
+      "defaultValue": "1",
+      "required": true,
+      "listOfValues1": ["Yes", "No"]
+    }
+  ]
+}
